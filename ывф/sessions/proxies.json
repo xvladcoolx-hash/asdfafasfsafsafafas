@@ -1,0 +1,16 @@
+{
+    "akk2": {
+        "type": "socks5",
+        "addr": "91.188.240.180",
+        "port": "9681",
+        "username": "MBTKJs",
+        "password": "E4HP4X"
+    },
+    "akk3": {
+        "type": "socks5",
+        "addr": "91.188.240.180",
+        "port": "9681",
+        "username": "MBTKJs",
+        "password": "E4HP4X"
+    }
+}
